@@ -13,7 +13,7 @@ navbar:
   list: 
     - title: "Research Lab"
       url: "/labs/"
-    - title: "Commissions"
+    - title: "Services"
       url: "/#services"
   button: 
     title: "Commission →"
