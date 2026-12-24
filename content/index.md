@@ -3,7 +3,7 @@ layout: home.dax
 title: "Axcora Technology — Sovereign Web Architect & AI Research Lab"
 description: "Axcora Zetta Core is a sovereign web architect and AI research lab. Custom web architecture, private AI automation, and autonomous publishing systems. Own 100%."
 hero:
-  kicker: "SOVEREIGN WEB ARCHITECT • AI RESEARCH LAB • ZETTA CORE • EST. 2018"
+  kicker: "SOVEREIGN WEB ARCHITECT • AI RESEARCH LAB • ZETTA CORE"
   title: "We engineer sovereign web systems"
   title_em: "with architectural integrity and applied intelligence."
   desc: "Custom web architecture. Private AI automation. Autonomous publishing. Every system is built inside your infrastructure, under your ownership, to one standard: built to rank, not rent."
